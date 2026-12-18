@@ -12,6 +12,13 @@ A lightweight, fictional Python command-line utility for inspecting weather obse
 
 ```bash
 python3 -m orbit.cli --city "Solaria" --unit c
+python3 -m orbit.cli --city "Vespera" --unit f
+```
+
+## Running Tests
+
+```bash
+python3 -m unittest discover -s tests
 ```
 
 ## Modules
@@ -20,6 +27,7 @@ python3 -m orbit.cli --city "Solaria" --unit c
 - `orbit/units.py` — temperature and wind-speed unit conversions
 - `orbit/cache.py` — in-memory observation cache
 - `orbit/formatter.py` — terminal output formatting
+- `orbit/stations.py` — fictional station dataset loader
 
 ## License
 
