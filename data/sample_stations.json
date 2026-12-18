@@ -1,0 +1,38 @@
+[
+  {
+    "id": "SOL-01",
+    "city": "Solaria",
+    "region": "Helios Basin",
+    "temp_c": 21.5,
+    "condition": "Partly Cloudy",
+    "humidity": 54,
+    "wind_kph": 12.4
+  },
+  {
+    "id": "VER-02",
+    "city": "Vespera",
+    "region": "Northern Ridge",
+    "temp_c": 8.2,
+    "condition": "Light Rain",
+    "humidity": 82,
+    "wind_kph": 24.0
+  },
+  {
+    "id": "AET-03",
+    "city": "Aethelgard",
+    "region": "Highland Plateau",
+    "temp_c": -3.4,
+    "condition": "Snow Flurries",
+    "humidity": 68,
+    "wind_kph": 18.5
+  },
+  {
+    "id": "MIR-04",
+    "city": "Mirella",
+    "region": "Azure Coast",
+    "temp_c": 28.9,
+    "condition": "Sunny",
+    "humidity": 41,
+    "wind_kph": 9.1
+  }
+]
