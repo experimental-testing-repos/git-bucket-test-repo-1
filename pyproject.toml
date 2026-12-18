@@ -1,0 +1,9 @@
+[project]
+name = "orbit-weather-cli"
+version = "0.1.0"
+description = "Fictional weather CLI demo fixture"
+requires-python = ">=3.9"
+license = { text = "MIT OR Apache-2.0" }
+
+[project.scripts]
+orbit = "orbit.cli:main"
