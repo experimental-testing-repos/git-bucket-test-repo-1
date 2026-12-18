@@ -1,5 +1,7 @@
 """Command-line entry point for Orbit Weather CLI."""
 
+from __future__ import annotations
+
 import argparse
 from orbit.formatter import format_report
 from orbit.units import celsius_to_fahrenheit

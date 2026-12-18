@@ -1,5 +1,7 @@
 """Simple in-memory cache for weather observations."""
 
+from __future__ import annotations
+
 from typing import Any
 
 
