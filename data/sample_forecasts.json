@@ -1,0 +1,12 @@
+{
+  "Solaria": [
+    { "day": "Mon", "high_c": 23.0, "low_c": 14.5, "condition": "Sunny" },
+    { "day": "Tue", "high_c": 21.5, "low_c": 13.0, "condition": "Partly Cloudy" },
+    { "day": "Wed", "high_c": 19.8, "low_c": 12.2, "condition": "Breezy" }
+  ],
+  "Vespera": [
+    { "day": "Mon", "high_c": 10.2, "low_c": 5.1, "condition": "Light Rain" },
+    { "day": "Tue", "high_c": 11.4, "low_c": 6.0, "condition": "Overcast" },
+    { "day": "Wed", "high_c": 13.0, "low_c": 6.8, "condition": "Clearing" }
+  ]
+}
